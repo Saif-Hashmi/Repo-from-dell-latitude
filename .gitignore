@@ -1,0 +1,24 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE folders
+.vscode/
+.idea/
+*.swp
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+__pycache__/
+
+# Secrets: never commit these
+.env
+*.key
